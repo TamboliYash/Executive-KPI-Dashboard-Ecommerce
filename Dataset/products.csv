@@ -1,0 +1,181 @@
+product_id,product_name,category,list_price_inr,unit_cost_inr,size
+P0001,Embroidered Kurta 001,Kurtas,799,325.56,Free Size
+P0002,Silk Blend Saree 002,Sarees,1499,833.02,S
+P0003,Daily Wear Kurti 003,Kurtis,799,469.68,S
+P0004,Festive Lehenga 004,Lehengas,1999,764.47,S
+P0005,Anarkali Suit Set 005,Salwar Suits,2999,1324.32,L
+P0006,Embroidered Dupatta 006,Dupattas,999,615.85,S
+P0007,Embroidered Kurta 007,Kurtas,999,478.38,S
+P0008,Chiffon Saree 008,Sarees,4999,2219.92,M
+P0009,Rayon Printed Kurti 009,Kurtis,3999,1781.96,M
+P0010,Festive Lehenga 010,Lehengas,799,306.02,L
+P0011,Cotton Salwar Suit 011,Salwar Suits,4999,2669.64,L
+P0012,Embroidered Dupatta 012,Dupattas,1499,821.43,M
+P0013,Embroidered Kurta 013,Kurtas,2999,1183.14,XL
+P0014,Chiffon Saree 014,Sarees,2499,1424.91,L
+P0015,Rayon Printed Kurti 015,Kurtis,1299,531.67,Free Size
+P0016,Bridal Style Lehenga 016,Lehengas,1299,613.97,XL
+P0017,Anarkali Suit Set 017,Salwar Suits,799,460.53,L
+P0018,Printed Dupatta 018,Dupattas,2999,1591.8,M
+P0019,Cotton Straight Kurta 019,Kurtas,799,317.43,M
+P0020,Printed Cotton Saree 020,Sarees,4999,2273.2,Free Size
+P0021,Office Wear Kurti 021,Kurtis,2499,1542.92,XL
+P0022,Bridal Style Lehenga 022,Lehengas,1999,1009.54,L
+P0023,Chanderi Suit Set 023,Salwar Suits,1499,785.4,XL
+P0024,Chiffon Dupatta 024,Dupattas,1999,963.15,XL
+P0025,Printed Anarkali Kurta 025,Kurtas,1299,769.07,M
+P0026,Printed Cotton Saree 026,Sarees,3999,1764.43,Free Size
+P0027,Office Wear Kurti 027,Kurtis,2999,1719.91,Free Size
+P0028,Embroidered Lehenga 028,Lehengas,799,465.61,S
+P0029,Cotton Salwar Suit 029,Salwar Suits,1499,684.99,XL
+P0030,Embroidered Dupatta 030,Dupattas,1999,1087.32,L
+P0031,Cotton Straight Kurta 031,Kurtas,999,484.08,Free Size
+P0032,Chiffon Saree 032,Sarees,2499,1223.91,S
+P0033,Rayon Printed Kurti 033,Kurtis,2499,1482.03,L
+P0034,Embroidered Lehenga 034,Lehengas,799,346.32,Free Size
+P0035,Cotton Salwar Suit 035,Salwar Suits,1499,908.56,Free Size
+P0036,Chiffon Dupatta 036,Dupattas,1499,740.68,L
+P0037,Embroidered Kurta 037,Kurtas,1999,787.82,S
+P0038,Chiffon Saree 038,Sarees,3999,1957.51,Free Size
+P0039,Daily Wear Kurti 039,Kurtis,1299,600.53,L
+P0040,Festive Lehenga 040,Lehengas,1999,1026.69,XL
+P0041,Chanderi Suit Set 041,Salwar Suits,1299,687.85,L
+P0042,Chiffon Dupatta 042,Dupattas,799,391.54,S
+P0043,A-Line Kurta 043,Kurtas,1999,839.64,L
+P0044,Festive Saree 044,Sarees,2499,1043.99,XL
+P0045,Daily Wear Kurti 045,Kurtis,999,584.94,Free Size
+P0046,Festive Lehenga 046,Lehengas,799,423.81,XL
+P0047,Anarkali Suit Set 047,Salwar Suits,3999,2229.74,L
+P0048,Chiffon Dupatta 048,Dupattas,1999,975.25,XL
+P0049,A-Line Kurta 049,Kurtas,1499,705.98,M
+P0050,Silk Blend Saree 050,Sarees,799,384.92,S
+P0051,Daily Wear Kurti 051,Kurtis,1499,582.06,M
+P0052,Festive Lehenga 052,Lehengas,999,518.19,XL
+P0053,Anarkali Suit Set 053,Salwar Suits,3999,2040.47,XL
+P0054,Chiffon Dupatta 054,Dupattas,999,403.18,XL
+P0055,Embroidered Kurta 055,Kurtas,4999,1917.31,Free Size
+P0056,Festive Saree 056,Sarees,999,459.19,XL
+P0057,Daily Wear Kurti 057,Kurtis,2499,1166.81,M
+P0058,Festive Lehenga 058,Lehengas,2999,1207.9,S
+P0059,Anarkali Suit Set 059,Salwar Suits,799,420.76,S
+P0060,Embroidered Dupatta 060,Dupattas,2999,1637.64,L
+P0061,Cotton Straight Kurta 061,Kurtas,799,355.58,S
+P0062,Chiffon Saree 062,Sarees,2499,1212.52,Free Size
+P0063,Office Wear Kurti 063,Kurtis,799,456.78,M
+P0064,Bridal Style Lehenga 064,Lehengas,1299,569.49,L
+P0065,Chanderi Suit Set 065,Salwar Suits,799,416.97,L
+P0066,Chiffon Dupatta 066,Dupattas,4999,2280.24,XL
+P0067,A-Line Kurta 067,Kurtas,2499,1448.66,M
+P0068,Silk Blend Saree 068,Sarees,1999,947.64,Free Size
+P0069,Daily Wear Kurti 069,Kurtis,1499,779.36,Free Size
+P0070,Embroidered Lehenga 070,Lehengas,4999,2519.16,Free Size
+P0071,Anarkali Suit Set 071,Salwar Suits,1499,711.7,S
+P0072,Embroidered Dupatta 072,Dupattas,999,552.94,M
+P0073,Printed Anarkali Kurta 073,Kurtas,1499,707.82,L
+P0074,Festive Saree 074,Sarees,1299,697.93,S
+P0075,Daily Wear Kurti 075,Kurtis,1999,976.96,XL
+P0076,Bridal Style Lehenga 076,Lehengas,2999,1748.72,XL
+P0077,Anarkali Suit Set 077,Salwar Suits,1499,687.28,S
+P0078,Chiffon Dupatta 078,Dupattas,2499,1328.55,L
+P0079,Cotton Straight Kurta 079,Kurtas,1999,1130.33,Free Size
+P0080,Printed Cotton Saree 080,Sarees,999,417.53,L
+P0081,Rayon Printed Kurti 081,Kurtis,1499,808.5,M
+P0082,Embroidered Lehenga 082,Lehengas,3999,2368.98,M
+P0083,Cotton Salwar Suit 083,Salwar Suits,2999,1518.42,S
+P0084,Chiffon Dupatta 084,Dupattas,2999,1706.84,L
+P0085,A-Line Kurta 085,Kurtas,999,448.14,S
+P0086,Silk Blend Saree 086,Sarees,799,399.85,S
+P0087,Rayon Printed Kurti 087,Kurtis,999,531.67,L
+P0088,Festive Lehenga 088,Lehengas,999,611.97,S
+P0089,Anarkali Suit Set 089,Salwar Suits,2499,1511.27,M
+P0090,Embroidered Dupatta 090,Dupattas,1999,1035.18,S
+P0091,Printed Anarkali Kurta 091,Kurtas,2499,958.6,XL
+P0092,Chiffon Saree 092,Sarees,2999,1675.62,XL
+P0093,Office Wear Kurti 093,Kurtis,1999,1056.3,S
+P0094,Festive Lehenga 094,Lehengas,3999,1904.22,Free Size
+P0095,Chanderi Suit Set 095,Salwar Suits,999,393.03,M
+P0096,Embroidered Dupatta 096,Dupattas,1499,891.89,Free Size
+P0097,Embroidered Kurta 097,Kurtas,2999,1852.61,S
+P0098,Festive Saree 098,Sarees,999,523.77,M
+P0099,Office Wear Kurti 099,Kurtis,799,346.13,S
+P0100,Embroidered Lehenga 100,Lehengas,2499,1521.49,M
+P0101,Anarkali Suit Set 101,Salwar Suits,4999,2344.65,L
+P0102,Chiffon Dupatta 102,Dupattas,1999,826.55,L
+P0103,Cotton Straight Kurta 103,Kurtas,1499,653.58,S
+P0104,Silk Blend Saree 104,Sarees,2499,1017.0,M
+P0105,Daily Wear Kurti 105,Kurtis,999,596.78,M
+P0106,Festive Lehenga 106,Lehengas,799,404.96,M
+P0107,Cotton Salwar Suit 107,Salwar Suits,1499,755.83,XL
+P0108,Printed Dupatta 108,Dupattas,1999,1029.95,XL
+P0109,Embroidered Kurta 109,Kurtas,2999,1547.91,M
+P0110,Silk Blend Saree 110,Sarees,999,433.91,M
+P0111,Rayon Printed Kurti 111,Kurtis,1999,772.12,Free Size
+P0112,Festive Lehenga 112,Lehengas,2999,1217.87,XL
+P0113,Chanderi Suit Set 113,Salwar Suits,799,428.68,L
+P0114,Embroidered Dupatta 114,Dupattas,799,483.36,Free Size
+P0115,Embroidered Kurta 115,Kurtas,4999,2410.23,XL
+P0116,Silk Blend Saree 116,Sarees,3999,2122.53,XL
+P0117,Daily Wear Kurti 117,Kurtis,2499,1142.61,Free Size
+P0118,Festive Lehenga 118,Lehengas,2999,1250.76,M
+P0119,Cotton Salwar Suit 119,Salwar Suits,999,601.71,L
+P0120,Printed Dupatta 120,Dupattas,3999,2428.97,XL
+P0121,Printed Anarkali Kurta 121,Kurtas,1499,759.25,XL
+P0122,Festive Saree 122,Sarees,3999,1978.05,M
+P0123,Rayon Printed Kurti 123,Kurtis,3999,2234.98,Free Size
+P0124,Bridal Style Lehenga 124,Lehengas,3999,1875.05,Free Size
+P0125,Anarkali Suit Set 125,Salwar Suits,2999,1573.48,L
+P0126,Embroidered Dupatta 126,Dupattas,1499,839.34,XL
+P0127,A-Line Kurta 127,Kurtas,3999,1854.88,S
+P0128,Festive Saree 128,Sarees,799,417.63,M
+P0129,Rayon Printed Kurti 129,Kurtis,2999,1708.95,L
+P0130,Embroidered Lehenga 130,Lehengas,1999,919.79,L
+P0131,Cotton Salwar Suit 131,Salwar Suits,999,442.08,L
+P0132,Chiffon Dupatta 132,Dupattas,799,490.54,M
+P0133,Embroidered Kurta 133,Kurtas,1299,719.04,Free Size
+P0134,Festive Saree 134,Sarees,1299,694.38,XL
+P0135,Daily Wear Kurti 135,Kurtis,2999,1791.4,Free Size
+P0136,Embroidered Lehenga 136,Lehengas,2499,1112.05,S
+P0137,Cotton Salwar Suit 137,Salwar Suits,2999,1495.24,L
+P0138,Embroidered Dupatta 138,Dupattas,1299,612.91,L
+P0139,A-Line Kurta 139,Kurtas,2999,1660.39,Free Size
+P0140,Festive Saree 140,Sarees,4999,2967.84,XL
+P0141,Office Wear Kurti 141,Kurtis,2499,1529.63,M
+P0142,Festive Lehenga 142,Lehengas,3999,2207.7,XL
+P0143,Cotton Salwar Suit 143,Salwar Suits,1999,897.89,Free Size
+P0144,Embroidered Dupatta 144,Dupattas,999,597.59,M
+P0145,Printed Anarkali Kurta 145,Kurtas,1499,632.83,XL
+P0146,Festive Saree 146,Sarees,1499,604.12,M
+P0147,Office Wear Kurti 147,Kurtis,2499,1272.2,Free Size
+P0148,Festive Lehenga 148,Lehengas,1999,1031.82,L
+P0149,Chanderi Suit Set 149,Salwar Suits,2999,1399.86,XL
+P0150,Printed Dupatta 150,Dupattas,3999,2058.25,Free Size
+P0151,A-Line Kurta 151,Kurtas,799,461.0,Free Size
+P0152,Printed Cotton Saree 152,Sarees,2999,1647.17,XL
+P0153,Rayon Printed Kurti 153,Kurtis,4999,3058.08,L
+P0154,Festive Lehenga 154,Lehengas,1499,683.61,XL
+P0155,Chanderi Suit Set 155,Salwar Suits,2499,1308.12,Free Size
+P0156,Printed Dupatta 156,Dupattas,799,314.7,S
+P0157,A-Line Kurta 157,Kurtas,999,441.39,XL
+P0158,Chiffon Saree 158,Sarees,1299,742.06,L
+P0159,Daily Wear Kurti 159,Kurtis,3999,2224.99,L
+P0160,Embroidered Lehenga 160,Lehengas,4999,2789.9,Free Size
+P0161,Anarkali Suit Set 161,Salwar Suits,2999,1788.54,L
+P0162,Embroidered Dupatta 162,Dupattas,999,593.05,L
+P0163,Embroidered Kurta 163,Kurtas,1999,1148.98,S
+P0164,Printed Cotton Saree 164,Sarees,1299,658.32,S
+P0165,Rayon Printed Kurti 165,Kurtis,799,490.88,L
+P0166,Festive Lehenga 166,Lehengas,1499,657.18,XL
+P0167,Chanderi Suit Set 167,Salwar Suits,4999,2357.38,L
+P0168,Printed Dupatta 168,Dupattas,1999,1025.11,S
+P0169,Embroidered Kurta 169,Kurtas,4999,3075.11,Free Size
+P0170,Silk Blend Saree 170,Sarees,4999,2020.14,L
+P0171,Daily Wear Kurti 171,Kurtis,1999,1047.33,S
+P0172,Festive Lehenga 172,Lehengas,2499,1489.22,XL
+P0173,Chanderi Suit Set 173,Salwar Suits,799,347.52,M
+P0174,Printed Dupatta 174,Dupattas,1999,839.31,S
+P0175,Embroidered Kurta 175,Kurtas,2499,1011.21,Free Size
+P0176,Festive Saree 176,Sarees,1299,782.49,Free Size
+P0177,Daily Wear Kurti 177,Kurtis,2499,1068.01,L
+P0178,Festive Lehenga 178,Lehengas,1999,1221.13,M
+P0179,Chanderi Suit Set 179,Salwar Suits,4999,2357.83,M
+P0180,Printed Dupatta 180,Dupattas,1499,674.56,L
